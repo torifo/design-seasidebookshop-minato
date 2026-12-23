@@ -2,6 +2,8 @@
 
 > **架空ブランド注記**: 港綴じは本デザイン研究のために作成した架空書店です。実在の店舗・商品ではありません。
 
+**Live**: https://design.seasidebookshop-minato.riumu.net/
+
 ## Overview
 
 **seaside bookshop design research series** の「瀬戸内の小港」ペルソナ作品。
