@@ -19,20 +19,22 @@
 | **Aesthetic** | 瀬戸内の白壁 × 便箋 × 活版 |
 | **Target Persona** | 島旅の途中で静かに本を選ぶ30〜50代 |
 | **Books** | 随筆、短篇、島の小冊子、便箋、旅の紙もの |
-| **Color** | Paper `#f8f3e7` + Ai `#1f4d65` + Rust `#a35a42` |
-| **Display Font** | Shippori Mincho |
+| **Color** | Paper `#f8f3e7` + Ai `#1f4d65`（押せるもの・棚の名）+ Ink `#172333`（見出し・来店の地）+ Rust `#a35a42`（判子の枠・印・船体）。文字は、本文 `#44545a`、朱 `#8c4631`、濃紺の上 `#e7ddce` |
+| **Display Font** | Shippori Mincho（600）、判子・日付・時刻は BIZ UDMincho（700） |
 | **Body Font** | Zen Kaku Gothic New |
 
 ## Design Approach
 
-- ヒーローは縦書き見出しと港写真の2カラムで、便箋の余白を作る
-- 棚分類を「凪」「島影」「便り」「灯台」にし、通常のジャンル名を避ける
+- ヒーローは縦書きの便箋と、瀬戸内の島影の写真の2カラム。見出しも本文も縦書きで、本文は罫のあいだに1行ずつ収める
+- 棚分類を「凪」「島影」「便り」「灯台」にし、通常のジャンル名を避ける。4つの棚を点線の航路でつなぐ
 - 店主の日誌を港の掲示板のように短い文章で配置
-- 予約や購入より、船便に合わせた来店情報を重視する
+- 予約や購入より、船便に合わせた来店情報を重視する。営業時間は、開店から閉店へ渡し船が渡る形で見せる
+- 写真は4枚。船の来ていない島影 → 開いた古い本 → 朝の港町 → 海を渡る渡し船の順に、待つ時間が進む
+- スマホのメニューは、縦書きの便箋が頭の帯の下から引き出される
 
 ## Tech
 
-- Vanilla HTML / CSS — single file (`index.html`)
+- Vanilla HTML / CSS / JS — single file (`index.html`)
 - Google Fonts: Shippori Mincho, BIZ UDMincho, Zen Kaku Gothic New
 - ビルドツール不要
 
