@@ -64,3 +64,13 @@ Restart the agent; it is matched automatically by the skill's `description` (ski
 ## Series
 
 このサイトは **seaside bookshop design research series** の一作です。
+
+## ライセンス
+
+© 2026 torifo. All rights reserved.
+
+無断での利用・改変・再配布はできません。
+
+同梱の `SKILL.md` を手元のエージェントに読ませて、デザインの参考にすることはできます。
+
+写真は Unsplash のもので、[Unsplash License](https://unsplash.com/license) に従います。
